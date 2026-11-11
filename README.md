@@ -14,8 +14,8 @@ Available DOCT contrasts
 - LIV (coming soon).
 - OCT correlation decay speed (OCDS) (coming soon).
 
-- The detailed methods of aLIV and Swiftness can be found in [Morishita et al., arXiv(2024)](https://doi.org/10.48550/arXiv.2412.09351).
-- The details of LIV and OCDS can be found at [El-Sadek et al., Biomedical Optics Express (2020)](https://doi.org/10.1364/BOE.404336).
+- The detailed methods of aLIV and Swiftness can be found in [Morishita et al., _Biomedical Optitcs Express_ **17**, 322-345 (2026)](https://doi.org/10.1364/BOE.574972).
+- The details of LIV and OCDS can be found at [El-Sadek et al., _Biomedical Optics Express_ (2020)](https://doi.org/10.1364/BOE.404336).
 
 ### Functions to compute each algorithm
 - aLIV, Swiftness : vliv_postprocessing () (included in [postprocess_vliv.py](Program/VLIV/postprocess_vliv.py))
