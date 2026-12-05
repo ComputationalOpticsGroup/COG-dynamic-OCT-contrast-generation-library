@@ -126,7 +126,7 @@ def vliv_postprocessing(path_OCT, volumeDataType, frameSeparationTime ,
         oct_db [floc] = 10*np.log10(np.nanmean(sparseSequence, axis=0))
         
         ## Compute VLIV
-        VLIV , possibleMtw , VoV = computeVLIV(sparseSequence, timePoints, maxTimeWidth =  np.nan, compute_VoV = False)
+        VLIV , possibleMtw , VoV = computeVLIV(sparseSequence, timePoints, maxTimeWidth =  np.nan, compute_VoV = compute_VoV)
         
         ## Average LIV curve
         if average_LivCurve == True:
